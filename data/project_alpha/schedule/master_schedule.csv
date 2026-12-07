@@ -1,0 +1,10 @@
+activity_id,wbs,activity_name,package_id,baseline_start,baseline_finish,need_by_date,total_float_days,is_critical_path,daily_delay_cost_usd,owner
+A-2030,2.1.1,Electrical Room B1 Housekeeping Pads & Embeds,PKG-EL-480V-01,2027-01-10,2027-02-20,2027-02-20,5,true,45000,Vikram Rao (Civil)
+A-2040,2.1.2,480V Switchgear Delivery Rigging & Energization,PKG-EL-480V-01,2027-03-15,2027-04-25,2027-03-15,0,true,185000,Priya Deshmukh (Electrical)
+A-2055,2.2.1,Chiller Plant Room Pad Pour & Piping Rough-In,PKG-ME-CHLR-02,2027-01-15,2027-02-28,2027-01-15,0,true,140000,Rohan Iyer (Mechanical)
+A-2060,2.1.3,UPS Battery Room Floor Reinforcement & Rack Install,PKG-EL-UPS-03,2027-02-01,2027-03-20,2027-02-01,3,true,110000,Priya Deshmukh (Electrical)
+A-2070,2.2.2,Data Hall 1 CRAH Installation & Controls Tie-In,PKG-ME-CRAH-06,2027-03-05,2027-04-15,2027-03-05,22,false,35000,Rohan Iyer (Mechanical)
+A-2075,2.1.4,Overhead Busway Installation Data Hall 1,PKG-EL-BUS-07,2027-03-20,2027-04-30,2027-03-20,14,false,60000,Priya Deshmukh (Electrical)
+A-2080,2.3.1,Backup Generator Yard Acoustic Enclosure & Exhaust,PKG-EL-GEN-04,2027-03-25,2027-05-05,2027-03-25,18,false,80000,Vikram Rao (Civil)
+A-2090,2.4.1,Data Hall 1 Fire Detection Commissioning,PKG-FP-VESDA-05,2027-04-20,2027-05-15,2027-04-20,10,false,50000,Meera Nair (Commissioning)
+A-2100,2.5.0,Integrated Systems Testing (IST) & Handover,ALL,2027-05-16,2027-06-15,2027-05-16,0,true,250000,Arjun Kapoor (Project Director)

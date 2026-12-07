@@ -1,0 +1,8 @@
+submittal_id,package_id,title,vendor_name,vendor_email,spec_section,due_date,received_date,status,days_overdue,linked_activity_id,notes
+SUB-001,PKG-EL-480V-01,480V Switchgear Shop Drawings & Seismic Calcs,Siemens Energy India Ltd.,r.kulkarni@siemens-demo.example,26 24 13,2026-11-24,,OVERDUE,13,A-2040,Pending PE stamp on Zone IV anchorage sheet
+SUB-002,PKG-ME-CHLR-02,1200-Ton Centrifugal Chiller Vibration Isolation Data,Trane India Commercial,a.verma@trane-demo.example,23 64 16,2026-11-20,,OVERDUE,17,A-2055,Critical path chiller pad pour blocked until approved
+SUB-003,PKG-EL-UPS-03,2.5MW Static UPS Battery Rack Seismic Layout,Vertiv Power India,s.nair@vertiv-demo.example,26 33 53,2026-11-26,,OVERDUE,11,A-2060,Revised slab loading requested by structural EOR
+SUB-004,PKG-EL-GEN-04,3.0MW Diesel Generator Exhaust Silencer Acoustic Report,Cummins Power Generation,p.joshi@cummins-demo.example,26 32 13,2026-12-03,,OVERDUE,4,A-2080,4 days late (under 7-day chase threshold)
+SUB-005,PKG-FP-VESDA-05,VESDA Aspirating Smoke Detection Pipe Calculations,Honeywell Fire Systems,k.mehta@honeywell-demo.example,28 31 00,2026-11-18,2026-11-17,APPROVED,0,A-2090,Approved as noted by Fire Marshal
+SUB-006,PKG-ME-CRAH-06,CRAH Unit Coil Submittal & BMS BACnet Points List,Stulz CHSPL India,d.patel@stulz-demo.example,23 81 23,2026-11-22,,OVERDUE,15,A-2070,15 days overdue; non-critical float 22 days
+SUB-007,PKG-EL-BUS-07,3200A Overhead Busway Coordination & Tap-Off Schedule,Schneider Electric India,n.rao@schneider-demo.example,26 25 00,2026-12-12,,PENDING,0,A-2075,Not yet due

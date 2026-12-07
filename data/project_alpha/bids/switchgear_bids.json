@@ -1,0 +1,88 @@
+{
+  "package_id": "PKG-EL-480V-01",
+  "package_name": "480V 4000A Metal-Enclosed Drawout Switchgear (4 Lineups)",
+  "project": "Project Alpha - Navi Mumbai 40MW Data Center",
+  "budget_usd": 1850000,
+  "required_on_site_date": "2027-03-15",
+  "reference_date": "2026-12-07",
+  "bids": [
+    {
+      "bid_id": "BID-SIEMENS-2026-041",
+      "vendor_name": "Siemens Energy India Ltd.",
+      "vendor_id": "VND-101",
+      "contact_email": "r.kulkarni@siemens-demo.example",
+      "quote_date": "2026-11-28",
+      "validity_days": 30,
+      "quoted_base_usd": 1720000,
+      "lead_time_weeks": 12,
+      "projected_delivery_date": "2027-03-01",
+      "line_items": [
+        {"code": "LI-01", "item": "4x 4000A Main-Tie-Main Switchgear Lineups (WL Series)", "qty": 4, "unit_usd": 365000, "total_usd": 1460000, "included": true},
+        {"code": "LI-02", "item": "4x Equipped 800A Spare Drawout Breakers (20% spare)", "qty": 4, "unit_usd": 18500, "total_usd": 74000, "included": true},
+        {"code": "LI-03", "item": "Infrared Viewing Windows (all compartments)", "qty": 32, "unit_usd": 950, "total_usd": 30400, "included": true},
+        {"code": "LI-04", "item": "Seismic Zone IV Certification & Stamped Calculations", "qty": 1, "unit_usd": 38000, "total_usd": 38000, "included": true},
+        {"code": "LI-05", "item": "3-Day Factory Witness Test (FWT) + Primary Injection", "qty": 1, "unit_usd": 42600, "total_usd": 42600, "included": true},
+        {"code": "LI-06", "item": "FOB Jobsite Freight, Rigging to Room B1 & NETA Support", "qty": 1, "unit_usd": 75000, "total_usd": 75000, "included": true}
+      ],
+      "exclusions": [
+        "Concrete housekeeping pad construction (by Civil GC - standard exclusion)"
+      ],
+      "commercial_terms": "20% advance, 60% upon FWT pass, 20% upon site commissioning. Firm fixed price through 2026-12-28.",
+      "datasheet_ref": "submittals/ds_siemens_wl480.md"
+    },
+    {
+      "bid_id": "BID-VOLTMAX-2026-019",
+      "vendor_name": "VoltMax Power Systems Pvt. Ltd.",
+      "vendor_id": "VND-102",
+      "contact_email": "bids@voltmax-demo.example",
+      "quote_date": "2026-11-30",
+      "validity_days": 15,
+      "quoted_base_usd": 1545000,
+      "lead_time_weeks": 11,
+      "projected_delivery_date": "2027-02-22",
+      "line_items": [
+        {"code": "LI-01", "item": "4x 4000A Switchgear Lineups (VM-4000E)", "qty": 4, "unit_usd": 355000, "total_usd": 1420000, "included": true},
+        {"code": "LI-02", "item": "Spare Breaker Provisions (empty cubicles only, breakers excluded)", "qty": 4, "unit_usd": 6250, "total_usd": 25000, "included": false, "estimated_gap_usd": 76000},
+        {"code": "LI-03", "item": "Infrared Viewing Windows", "qty": 32, "unit_usd": 0, "total_usd": 0, "included": false, "estimated_gap_usd": 34000},
+        {"code": "LI-04", "item": "Seismic Zone IV Certification & Stamped Calculations", "qty": 1, "unit_usd": 0, "total_usd": 0, "included": false, "estimated_gap_usd": 52000},
+        {"code": "LI-05", "item": "3-Day Factory Witness Test (FWT)", "qty": 1, "unit_usd": 0, "total_usd": 0, "included": false, "estimated_gap_usd": 48000},
+        {"code": "LI-06", "item": "Freight & Site Rigging to Room B1", "qty": 1, "unit_usd": 100000, "total_usd": 100000, "included": false, "estimated_gap_usd": 85000, "note": "Quote is Ex-Works Pune only; rigging and NETA testing excluded"}
+      ],
+      "exclusions": [
+        "Excludes 4x 800A spare drawout breakers (space/provisions only; add $76,000)",
+        "Excludes Infrared viewing windows (add $34,000)",
+        "Excludes Seismic Zone IV shake-table certification and stamped anchorage calcs (add $52,000)",
+        "Excludes Factory Witness Test; standard factory routine test only (add $48,000)",
+        "Excludes off-loading, rigging to Electrical Room B1, and NETA acceptance testing support (add $85,000)",
+        "Uses tin-plated Aluminum main busbar (copper upgrade available at +$118,000 and +5 weeks lead time)"
+      ],
+      "commercial_terms": "30% non-refundable advance. Copper price escalation clause tied to LME index.",
+      "datasheet_ref": "submittals/ds_voltmax_vm4000e.md"
+    },
+    {
+      "bid_id": "BID-EATON-2026-088",
+      "vendor_name": "Eaton Electrical Industries",
+      "vendor_id": "VND-103",
+      "contact_email": "m.sharma@eaton-demo.example",
+      "quote_date": "2026-11-29",
+      "validity_days": 30,
+      "quoted_base_usd": 1765000,
+      "lead_time_weeks": 18,
+      "projected_delivery_date": "2027-04-12",
+      "line_items": [
+        {"code": "LI-01", "item": "4x 4000A Magnum DS Switchgear Lineups", "qty": 4, "unit_usd": 378000, "total_usd": 1512000, "included": true},
+        {"code": "LI-02", "item": "4x Equipped 800A Spare Drawout Breakers", "qty": 4, "unit_usd": 19000, "total_usd": 76000, "included": true},
+        {"code": "LI-03", "item": "Infrared Viewing Windows (all compartments)", "qty": 32, "unit_usd": 1000, "total_usd": 32000, "included": true},
+        {"code": "LI-04", "item": "Seismic Zone IV Certification & Stamped Calculations", "qty": 1, "unit_usd": 36000, "total_usd": 36000, "included": true},
+        {"code": "LI-05", "item": "3-Day Factory Witness Test + Primary Injection", "qty": 1, "unit_usd": 41000, "total_usd": 41000, "included": true},
+        {"code": "LI-06", "item": "FOB Jobsite Freight, Rigging & NETA Support", "qty": 1, "unit_usd": 68000, "total_usd": 68000, "included": true}
+      ],
+      "exclusions": [
+        "Concrete housekeeping pad construction (by Civil GC - standard exclusion)",
+        "Expedited air freight not included; standard ocean + customs requires 18 weeks"
+      ],
+      "commercial_terms": "15% advance, 70% upon shipment, 15% upon commissioning. Firm fixed price.",
+      "datasheet_ref": "submittals/ds_eaton_magnumds.md"
+    }
+  ]
+}
