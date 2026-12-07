@@ -1,10 +1,11 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import shutil
 from pathlib import Path
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.conductor import AmberConductor
@@ -222,3 +223,9 @@ def reset_demo() -> dict[str, Any]:
     if SEED_BACKUP.exists():
         shutil.copytree(SEED_BACKUP, LIVE_WORKSPACE, dirs_exist_ok=True)
     return {"reset": True, "message": "Durable SQLite state and Project Alpha workspace restored to Day 1 seed."}
+
+
+# Serve built React frontend in production (single-URL deploy)
+FRONTEND_DIST = Path("frontend/dist")
+if FRONTEND_DIST.exists():
+    app.mount("/", StaticFiles(directory=str(FRONTEND_DIST), html=True), name="frontend")
